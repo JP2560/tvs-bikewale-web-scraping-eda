@@ -1,0 +1,60 @@
+Bike_Name,Brand,Price_Min,Price_Max,Engine_CC,Power_BHP,Torque_Nm,Mileage_ARAI,Mileage_Owner,Kerb_Weight_KG,Fuel_Tank_Litres,Transmission,Fuel_Type,Rating,Rating_Count,Review_Count,Bike_URL
+TVS Ronin,TVS,130809.0,164207.0,225.9,20.1,19.93,42.0,41.0,159.0,14.0,5 Speed Manual,Petrol,4.6,1210.0,366.0,https://www.bikewale.com/tvs-bikes/ronin/
+TVS Apache RTR 160,TVS,110528.0,129176.0,159.7,15.82,13.85,61.0,,137.0,12.0,5 Speed Manual,Petrol,4.5,3376.0,906.0,https://www.bikewale.com/tvs-bikes/apache-160/
+TVS Raider 125,TVS,87617.0,104138.0,124.8,11.2,11.2,56.7,56.0,123.0,10.0,5 Speed Manual,Petrol,4.4,2998.0,693.0,https://www.bikewale.com/tvs-bikes/raider-125/
+TVS iQube,TVS,121346.0,189544.0,,,,,,115.0,2.3,Automatic,Electric,3.6,955.0,285.0,https://www.bikewale.com/tvs-bikes/iqube/
+TVS Ntorq 125,TVS,91553.0,106652.0,124.8,9.25,,48.5,43.0,111.0,5.8,Automatic,Petrol,4.4,2325.0,754.0,https://www.bikewale.com/tvs-bikes/ntorq-125/
+TVS Jupiter 125,TVS,88742.0,101816.0,124.8,8.04,,50.0,48.0,108.0,5.1, Automatic,Petrol,4.1,1002.0,289.0,https://www.bikewale.com/tvs-bikes/jupiter-125/
+TVS Apache RR 310,TVS,267165.0,315425.0,312.2,37.54,29.0,34.7,32.0,174.0,11.0,6 Speed Manual,Petrol,4.7,222.0,48.0,https://www.bikewale.com/tvs-bikes/apache-rr-310/
+TVS Jupiter,TVS,77935.0,93806.0,113.3,7.91,,53.84,49.0,105.0,5.1, Automatic,Petrol,4.5,1216.0,257.0,https://www.bikewale.com/tvs-bikes/jupiter/
+TVS Apache RTR 160 4V,TVS,116488.0,142324.0,159.7,17.31,14.73,41.4,45.0,144.0,12.0,5 Speed Manual,Petrol,4.5,2340.0,750.0,https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/
+TVS Ntorq 150,TVS,113424.0,122622.0,149.7,13.0,,,41.0,115.0,5.8,Automatic,Petrol,4.5,157.0,36.0,https://www.bikewale.com/tvs-bikes/ntorq-150/
+TVS Orbiter,TVS,104538.0,121529.0,,,,,,101.0,,,,4.3,224.0,62.0,https://www.bikewale.com/tvs-bikes/orbiter/
+TVS Apache RTR 310,TVS,229990.0,298259.0,312.12,35.08,28.7,30.0,32.0,169.0,11.0,6 Speed Manual,Petrol,4.8,69.0,16.0,https://www.bikewale.com/tvs-bikes/apache-rtr-310/
+TVS Apache RTX,TVS,199496.0,239057.0,299.0,35.5,28.5,,32.5,180.0,12.5,6 Speed Manual,Petrol,4.7,172.0,43.0,https://www.bikewale.com/tvs-bikes/apache-rtx/
+TVS Radeon,TVS,74793.0,85717.0,109.7,8.08,8.7,,63.0,113.0,10.0,4 Speed Manual,Petrol,4.3,656.0,172.0,https://www.bikewale.com/tvs-bikes/radeon/
+TVS XL 100 Heavy Duty,TVS,47932.0,62133.0,99.7,4.3,6.5,,57.0,88.0,4.0, Automatic,Petrol,4.4,430.0,90.0,https://www.bikewale.com/tvs-bikes/xl-100-heavy-duty/
+TVS Apache RTR 200 4V,TVS,138404.0,150282.0,197.75,20.54,17.25,41.9,38.0,152.0,12.0,5 Speed Manual,Petrol,4.5,1743.0,656.0,https://www.bikewale.com/tvs-bikes/apache-200/
+TVS Sport,TVS,65707.0,66694.0,109.7,8.08,8.7,80.0,70.0,112.0,10.0,4 Speed Manual,Petrol,4.4,1689.0,429.0,https://www.bikewale.com/tvs-bikes/sport/
+TVS Apache RTR 180,TVS,128572.0,129307.0,177.4,16.78,15.5,,42.0,140.0,12.0,5 Speed Manual,Petrol,4.6,708.0,184.0,https://www.bikewale.com/tvs-bikes/apache-180/
+TVS Zest 110,TVS,71153.0,78118.0,109.7,7.71,,,45.5,103.0,5.0,,Petrol,4.2,257.0,78.0,https://www.bikewale.com/tvs-bikes/zest-110/
+TVS XL 100 Comfort,TVS,60850.0,60850.0,99.7,4.29,6.5,,55.0,89.0,4.0, Automatic,Petrol,4.2,302.0,62.0,https://www.bikewale.com/tvs-bikes/xl-100-comfort/
+TVS X,TVS,264842.0,264842.0,,,,,,,,,,3.6,26.0,3.0,https://www.bikewale.com/tvs-bikes/x/
+TVS XL EV,TVS,60000.0,70000.0,,,,,,,,,,,,,https://www.bikewale.com/tvs-bikes/xl-ev/
+TVS Jupiter CNG,TVS,90000.0,100000.0,,,,,,,,,CNG and Petrol,5.0,1.0,,https://www.bikewale.com/tvs-bikes/jupiter-cng/
+TVS Jupiter Electric,TVS,110000.0,130000.0,,,,,,,,,,,,,https://www.bikewale.com/tvs-bikes/jupiter-electric/
+TVS RTS X,TVS,300000.0,320000.0,,,,,,,,Manual,Petrol,,,,https://www.bikewale.com/tvs-bikes/rts-x/
+TVS Raider 125 Flex-Fuel,TVS,100000.0,110000.0,124.8,11.2,11.2,,,,,5 Speed Manual,Petrol,,,,https://www.bikewale.com/tvs-bikes/raider-125-flex-fuel/
+TVS Tangent RR,TVS,400000.0,500000.0,,,,,,,,Manual,Petrol,,,,https://www.bikewale.com/tvs-bikes/tangent-rr/
+TVS RTR 125 LC,TVS,221000.0,222000.0,,,,,,,,Manual,Petrol,,,,https://www.bikewale.com/tvs-bikes/rtr-125-lc/
+TVS Ronin,TVS,,,,,,,,,,,,4.599999904632568,1210.0,366.0,https://www.bikewale.com/tvs-bikes/ronin/reviews/
+TVS Apache RTR 160,TVS,,,,,,,,,,,,4.5,3376.0,906.0,https://www.bikewale.com/tvs-bikes/apache-160/reviews/
+TVS Raider 125,TVS,,,,,,,,,,,,4.400000095367432,2998.0,693.0,https://www.bikewale.com/tvs-bikes/raider-125/reviews/
+TVS iQube,TVS,,,,,,,,,,,,3.5999999046325684,955.0,285.0,https://www.bikewale.com/tvs-bikes/iqube/reviews/
+TVS Ntorq 125,TVS,,,,,,,,,,,,4.400000095367432,2325.0,754.0,https://www.bikewale.com/tvs-bikes/ntorq-125/reviews/
+TVS Star City Plus,TVS,52518.0,75557.0,109.0,8.3,8.7,86.0,70.0,109.0,10.0,4 Speed Manual,Petrol,4.4,795.0,289.0,https://www.bikewale.com/tvs-bikes/star-city/
+TVS Scooty Pep Plus,TVS,43418.0,68455.0,88.0,5.0,,68.0,50.5,95.0,5.0,,Petrol,4.4,655.0,187.0,https://www.bikewale.com/tvs-bikes/scooty/
+TVS Scooty ES,TVS,0.0,0.0,,,,,,,,,Petrol,3.0,2.0,,https://www.bikewale.com/tvs-bikes/scooty-es/
+TVS Fiero FX,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.0,3.0,2.0,https://www.bikewale.com/tvs-bikes/fiero-fx/
+TVS Scooty Pep DLX,TVS,0.0,0.0,,,,,,,,,Petrol,4.2,5.0,3.0,https://www.bikewale.com/tvs-bikes/scooty-pep-dlx/
+TVS Star Deluxe,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.3,7.0,3.0,https://www.bikewale.com/tvs-bikes/star-deluxe/
+TVS Streak,TVS,0.0,0.0,,,,,,,,,Petrol,3.0,4.0,,https://www.bikewale.com/tvs-bikes/streak/
+TVS Victor Edge,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.7,3.0,1.0,https://www.bikewale.com/tvs-bikes/victor-edge/
+TVS Victor GLX,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.3,10.0,4.0,https://www.bikewale.com/tvs-bikes/victor-glx/
+TVS Victor GX,TVS,0.0,0.0,,,,,,,,Manual,Petrol,5.0,5.0,3.0,https://www.bikewale.com/tvs-bikes/victor-gx/
+TVS Victor,TVS,56063.0,61959.0,109.7,9.46,9.4,72.0,60.0,112.0,8.0,4 Speed Manual,Petrol,4.3,348.0,124.0,https://www.bikewale.com/tvs-bikes/victor/
+TVS Flame,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.0,3.0,,https://www.bikewale.com/tvs-bikes/flame/
+TVS Jive,TVS,45534.0,45534.0,110.0,8.0,8.0,62.0,,115.0,15.0,4 Speed Manual,Petrol,4.4,34.0,3.0,https://www.bikewale.com/tvs-bikes/jive/
+TVS MAX4R,TVS,40405.0,0.0,110.0,8.0,8.0,70.0,,118.0,12.0,4 Speed Manual,Petrol,4.8,8.0,,https://www.bikewale.com/tvs-bikes/max4r/
+TVS Star City,TVS,44869.0,43941.0,110.0,8.0,8.0,67.0,65.0,115.0,16.0,4 Speed Manual,Petrol,4.3,65.0,28.0,https://www.bikewale.com/tvs-bikes/starcity/
+TVS Wego,TVS,56206.0,55098.0,110.0,8.0,,70.0,48.0,108.0,5.0,,Petrol,4.3,314.0,133.0,https://www.bikewale.com/tvs-bikes/wego/
+TVS Fiero,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.8,4.0,,https://www.bikewale.com/tvs-bikes/fiero/
+TVS Samurai,TVS,0.0,0.0,,,,,,,,Manual,Petrol,5.0,1.0,1.0,https://www.bikewale.com/tvs-bikes/samurai/
+TVS Spectra,TVS,0.0,0.0,,,,,,,,,Petrol,2.5,1.0,1.0,https://www.bikewale.com/tvs-bikes/spectra/
+TVS Phoenix,TVS,56595.0,54243.0,124.53,10.9,11.0,77.0,60.0,116.0,12.0,4 Speed Manual,Petrol,4.7,52.0,21.0,https://www.bikewale.com/tvs-bikes/phoenix/
+TVS Max DLX,TVS,0.0,0.0,,,,,,,,Automatic,Petrol,,,,https://www.bikewale.com/tvs-bikes/max-dlx/
+TVS Victor - 2012,TVS,0.0,0.0,,,,,,,,Manual,Petrol,2.0,1.0,,https://www.bikewale.com/tvs-bikes/victor2012/
+TVS Centra,TVS,0.0,0.0,,,,,,,,Manual,Petrol,3.5,6.0,1.0,https://www.bikewale.com/tvs-bikes/centra/
+TVS Champ,TVS,0.0,0.0,,,,,,,,Manual,Petrol,5.0,1.0,1.0,https://www.bikewale.com/tvs-bikes/champ/
+TVS Excel,TVS,0.0,0.0,,,,,,,,Manual,Petrol,4.5,4.0,1.0,https://www.bikewale.com/tvs-bikes/excel/
+TVS Scooty Streak,TVS,45238.0,45238.0,88.0,5.0,,68.0,54.0,96.0,4.0,,Petrol,4.4,59.0,17.0,https://www.bikewale.com/tvs-bikes/scootystreak/
